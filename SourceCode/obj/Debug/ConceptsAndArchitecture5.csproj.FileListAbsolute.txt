@@ -1,0 +1,7 @@
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\ConceptsAndArchitecture5\SourceCode\obj\Debug\ConceptsAndArchitecture5.csproj.AssemblyReference.cache
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\ConceptsAndArchitecture5\SourceCode\obj\Debug\ConceptsAndArchitecture5.csproj.CoreCompileInputs.cache
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\ConceptsAndArchitecture5\SourceCode\bin\Debug\ConceptsAndArchitecture5.dll
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\ConceptsAndArchitecture5\SourceCode\bin\Debug\ConceptsAndArchitecture5.pdb
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\ConceptsAndArchitecture5\SourceCode\obj\Debug\Concepts.F7A3E89B.Up2Date
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\ConceptsAndArchitecture5\SourceCode\obj\Debug\ConceptsAndArchitecture5.dll
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\ConceptsAndArchitecture5\SourceCode\obj\Debug\ConceptsAndArchitecture5.pdb
